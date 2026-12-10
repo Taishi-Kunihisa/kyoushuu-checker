@@ -49,6 +49,7 @@ jobs:
           WEEKS: ${{ vars.WEEKS }}
           WEEKDAYS: ${{ vars.WEEKDAYS }}
           PERIODS: ${{ vars.PERIODS }}
+          OUKYU_TARGET: ""
           LOOP_MINUTES: "330"
           INTERVAL_MINUTES: "10"
           ACTIVE_FROM: "6"
